@@ -1,156 +1,105 @@
-<!-- ============ $ whoami ============ -->
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="alvaro@github:~$ whoami — Álvaro Miguel, Software Engineer · Backend & Full Stack" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/alvaro-miguel01g/"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
-  <a href="mailto:alvaromgueiros@gmail.com"><img src="https://img.shields.io/badge/e--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=F0883E" alt="E-mail" /></a>
-  <a href="https://homeeasy-bd496.web.app"><img src="https://img.shields.io/badge/homeeasy-0D1117?style=for-the-badge&logo=firebase&logoColor=F0883E" alt="HomeEasy" /></a>
-  <img src="https://img.shields.io/badge/garanhuns,_pe-0D1117?style=for-the-badge&logo=googlemaps&logoColor=D2A8FF" alt="Garanhuns, PE" />
-  <img src="https://komarev.com/ghpvc/?username=AlvaroMGueiros&label=visitas&color=0D1117&style=for-the-badge" alt="Visitas" />
-</p>
-
-<br/>
-
-<!-- ============ 01. sobre_mim() ============ -->
-<img src="assets/h-sobre.svg" width="100%" alt="01. sobre_mim()" />
-
-<img src="assets/editor.svg" width="46%" align="right" alt="AlvaroMiguel.java" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=F0883E&width=440&height=26&lines=%3E+Ol%C3%A1!+Eu+sou+o+%C3%81lvaro+%F0%9F%91%8B;%3E+Software+Engineer+%C2%B7+Backend+%26+Full+Stack;%3E+Java+%2F+Spring+%C2%B7+NestJS+%C2%B7+C%23+%2F+.NET;%3E+git+commit+-m+%22sempre+evoluindo%22)](https://git.io/typing-svg)
-
-<div align="justify">
-
-Sou desenvolvedor de software com **mais de 3 anos de experiência** construindo, modernizando e sustentando aplicações em produção nos setores corporativo, de logística e de saúde pública.
-
-Meu foco está em `Backend` e `Full Stack`, da análise das regras de negócio até APIs, integrações, interfaces, bancos de dados e entrega. Trabalhei com sistemas legados, aplicações usadas por **mais de 7.000 usuários** e plataformas de rastreamento com contas de até **~5.000 dispositivos**.
-
-Gosto de investigar problemas, entender como as peças de um sistema se conectam e construir soluções simples, confiáveis e fáceis de evoluir.
-
-</div>
-
-```diff
-+ APIs e integrações com Java/Spring Boot, NestJS e C#/.NET
-+ Sistemas em produção para saúde pública, logística e corporativo
-+ Aberto a desafios de Backend e Full Stack
-- Bugs em produção (investigando, sempre)
-```
-
-<br clear="right"/>
-<br/>
-
-<!-- ============ 02. tecnologias() ============ -->
-<img src="assets/h-tecnologias.svg" width="100%" alt="02. tecnologias()" />
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,cs,dotnet,ts,js&theme=dark" alt="Java, Spring, Node.js, NestJS, C#, .NET, TypeScript e JavaScript" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,postgres,mysql,mongodb&theme=dark" alt="React, Angular, Next.js, HTML, CSS, PostgreSQL, MySQL e MongoDB" /><br/>
-  <img src="https://skillicons.dev/icons?i=redis,kafka,aws,docker,kubernetes,git,githubactions,linux&theme=dark" alt="Redis, Kafka, AWS, Docker, Kubernetes, Git, GitHub Actions e Linux" />
-</p>
-
-<p align="center"><sub>Clean Architecture · SOLID · DDD · Testes unitários e E2E · Jest · Swagger / OpenAPI · SQL Server · PostGIS · Otimização SQL · Sustentação em produção</sub></p>
-
-<br/>
-
-<!-- ============ 03. experiencia() ============ -->
-<img src="assets/h-experiencia.svg" width="100%" alt="03. experiencia()" />
-
-```yaml
-- empresa: DIMASTEC
-  cargo: Desenvolvimento Full Stack
-  periodo: abr/2025 — ago/2026
-  destaques:
-    - Backend MyDhas e integrações Saturno em Java 21 + Spring Boot
-    - Modernização em C#/.NET e serviços em Node.js, NestJS e TypeScript
-    - Dashboards React/TypeScript para mais de 7.000 usuários
-    - SQL, Redis, Kafka, AWS, Docker e Kubernetes em produção
-
-- empresa: Liga Labs / UPE  # bolsista, convênio UFAPE
-  cargo: Desenvolvimento Full Stack
-  periodo: abr/2026 — ago/2026
-  destaques:
-    - SISTERS, usado por hospitais de PE na terapia renal substitutiva
-    - APIs NestJS + TypeORM + PostgreSQL com Clean Architecture e DDD
-    - React/TypeScript, testes unitários e E2E, Swagger/OpenAPI
-    - Módulo de documentos com AWS S3, permissões e exclusão lógica
-
-- empresa: Show Tecnologia / Omnilink
-  cargo: Desenvolvimento Full Stack
-  periodo: mai/2023 — abr/2025
-  destaques:
-    - Responsável técnico pela evolução do Omnicarga
-    - APIs e telas de logística, cercas geográficas e monitoramento
-    - Evolução para a CEABS e internacionalização para a China
-    - Otimização SQL e pipelines com GitHub Actions e Docker
-```
-
-<br/>
-
-<!-- ============ 04. projetos() ============ -->
-<img src="assets/h-projetos.svg" width="100%" alt="04. projetos()" />
-
-> **🏠 HomeEasy** — marketplace de serviços locais que conecta clientes a profissionais. Nasceu como meu TCC no IFPE e estou reconstruindo como produto web e mobile: backend em **NestJS, TypeORM e PostgreSQL/PostGIS** com autenticação JWT, busca geográfica de profissionais e fluxos de solicitações e propostas.
-> <br/>`NestJS` `TypeScript` `PostgreSQL/PostGIS` `Angular` `React Native` · [aplicação publicada](https://homeeasy-bd496.web.app) · [repositório](https://github.com/AlvaroMGueiros/HomeEasy-1)
-
-<p align="center">
-  <a href="https://github.com/AlvaroMGueiros/kanban-api"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-1-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-1.svg?v=3" /><img width="49%" alt="kanban-api" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-1-dark.svg?v=3" /></picture></a>
-  <a href="https://github.com/AlvaroMGueiros/HomeEasy-Mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-2-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-2.svg?v=3" /><img width="49%" alt="HomeEasy-Mobile" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-2-dark.svg?v=3" /></picture></a>
-  <a href="https://github.com/AlvaroMGueiros/Korp_Teste_AlvaroMiguel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-3-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-3.svg?v=3" /><img width="49%" alt="Korp_Teste_AlvaroMiguel" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-3-dark.svg?v=3" /></picture></a>
-  <a href="https://github.com/AlvaroMGueiros/fullstack-integration-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-4-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-4.svg?v=3" /><img width="49%" alt="fullstack-integration-challenge" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/repo-4-dark.svg?v=3" /></picture></a>
-</p>
-
-<br/>
-
-<!-- ============ 05. formacao() ============ -->
-<img src="assets/h-formacao.svg" width="100%" alt="05. formacao()" />
-
-```diff
-@@ formação @@
-+ Bacharelado em Ciência da Computação — UFAPE (2022 — conclusão prevista em dez/2026)
-+ Técnico em Informática — IFPE (concluído em 2020)
-
-@@ aprendendo agora @@
-! Arquitetura de software, Java/Spring Boot e sistemas distribuídos
-! IA generativa como apoio, com revisão de código, testes e entendimento da solução
-
-@@ reconhecimento @@
-+ 🏆 Super Destaque em Transparência — Grupo Show Tecnologia (out/2024)
-```
-
-<p align="center">
-  <a href="https://verify.skilljar.com/c/f2tuzheed788"><img src="https://img.shields.io/badge/Claude_Platform_101-Anthropic-0D1117?style=flat-square&labelColor=F0883E" alt="Claude Platform 101 — Anthropic" /></a>
-  <a href="https://verify.skilljar.com/c/ztpirnd4r2zy"><img src="https://img.shields.io/badge/Claude_Code_101-Anthropic-0D1117?style=flat-square&labelColor=F0883E" alt="Claude Code 101 — Anthropic" /></a>
-  <img src="https://img.shields.io/badge/Scope_AI_Solutions-OpenAI-0D1117?style=flat-square&labelColor=F0883E" alt="Scope AI Solutions — OpenAI" />
-  <a href="https://www.credly.com/badges/93c973b8-a572-48b8-99e2-cd0090ed8868"><img src="https://img.shields.io/badge/Intro_to_Cybersecurity-Cisco-0D1117?style=flat-square&labelColor=F0883E" alt="Introduction to Cybersecurity — Cisco" /></a>
-</p>
-
-<br/>
-
-<!-- ============ 06. estatisticas() ============ -->
-<img src="assets/h-estatisticas.svg" width="100%" alt="06. estatisticas()" />
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/stats-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/stats.svg?v=3" /><img width="49%" alt="Estatísticas" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/stats-dark.svg?v=3" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/langs-dark.svg?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/langs.svg?v=3" /><img width="49%" alt="Linguagens" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/langs-dark.svg?v=3" /></picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AlvaroMGueiros&locale=pt_BR&hide_border=true&border_radius=12&background=0D1117&ring=F0883E&fire=F0883E&currStreakLabel=F0883E&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="Sequência de contribuições" />
-</p>
-
-<br/>
-
-<!-- ============ 07. contribuicoes() ============ -->
-<img src="assets/h-contribuicoes.svg" width="100%" alt="07. contribuicoes()" />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/code-contribution-graph-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/code-contribution-graph.svg?v=3" />
-  <img width="100%" alt="Contribuições do último ano em hexadecimal" src="https://raw.githubusercontent.com/AlvaroMGueiros/AlvaroMGueiros/output/code-contribution-graph-dark.svg?v=3" />
+  <source media="(max-width: 600px)" srcset="assets/faixa-celular.svg">
+  <img src="assets/faixa.svg" width="100%" alt="Álvaro Miguel, engenheiro de software full stack com foco em back-end. Linha do tempo da carreira: UFAPE desde 2022, Show Tecnologia de maio de 2023 a abril de 2025, DIMASTEC de abril de 2025 a agosto de 2026, Liga Labs de abril a novembro de 2026 e NTT DATA desde dezembro de 2026.">
 </picture>
 
-<!-- ============ exit ============ -->
-<p align="center">
-  <img src="assets/rodape.svg" width="100%" alt="Obrigado pela visita!" />
-</p>
+Trabalho com software em produção há mais de três anos, em logística, RH e saúde pública. Hoje sou Consultor em Engenharia de Sistemas na **NTT DATA**, com back-end em Java para o setor bancário. Moro em Garanhuns, Pernambuco, e trabalho remoto.
+
+**[Portfólio](https://alvaro-miguel-portfolio.vercel.app)** &nbsp;&nbsp; [Currículo em PDF](https://alvaro-miguel-portfolio.vercel.app/cv/alvaro-miguel-curriculo.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/alvaro-miguel01g/) &nbsp;&nbsp; [alvaromgueiros@gmail.com](mailto:alvaromgueiros@gmail.com)
+
+## Projetos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=homeeasy"><img src="assets/projetos/homeeasy.jpg" width="100%" alt="Página inicial do HomeEasy"></a>
+      <h3>HomeEasy</h3>
+      <p>Marketplace para encontrar profissionais da região, pedir orçamento e acompanhar o serviço. Começou como PPO no IFPE e hoje está no ar.</p>
+      <p>NestJS, PostgreSQL com PostGIS, Angular</p>
+      <p><a href="https://homeeasy-bd496.web.app/home">Abrir</a> &nbsp; <a href="https://github.com/AlvaroMGueiros/HomeEasy-1">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=homeeasy-mobile"><img src="assets/projetos/homeeasy-mobile.jpg" width="100%" alt="Telas do aplicativo HomeEasy"></a>
+      <h3>HomeEasy Mobile</h3>
+      <p>O aplicativo para Android e iOS, com mapa, chat e orçamentos, ligado à mesma API da versão web.</p>
+      <p>React Native, Expo, TypeScript</p>
+      <p><a href="https://github.com/AlvaroMGueiros/HomeEasy-Mobile">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=caderneta"><img src="assets/projetos/caderneta.jpg" width="100%" alt="Painel do dia na Caderneta"></a>
+      <h3>Caderneta</h3>
+      <p>Agenda, clientes e caixa para negócios de bairro. Um servidor atende vários negócios, com os dados separados pelo próprio banco. Em construção.</p>
+      <p>Java 21, Spring Boot, PostgreSQL, React</p>
+      <p><a href="https://github.com/AlvaroMGueiros/caderneta-api">Código do servidor</a> &nbsp; <a href="https://github.com/AlvaroMGueiros/caderneta-web">Código das telas</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=kanban"><img src="assets/projetos/kanban.jpg" width="100%" alt="Quadro Kanban com os prazos de cada projeto"></a>
+      <h3>Kanban</h3>
+      <p>Gestão de projetos em que o status e os prazos são calculados pelas datas. Tem 81 testes automatizados contra um banco de verdade.</p>
+      <p>Java 21, Spring Boot, PostgreSQL, React</p>
+      <p><a href="https://github.com/AlvaroMGueiros/kanban-api">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=webhooks"><img src="assets/projetos/webhooks.jpg" width="100%" alt="Terminal com a resposta do webhook e os testes"></a>
+      <h3>Integração por webhooks</h3>
+      <p>Confirma o recebimento em menos de 600 ms e processa o lote em fila, sem repetir trabalho. Nota 100 na avaliação do desafio.</p>
+      <p>Node.js, TypeScript, Redis com BullMQ</p>
+      <p><a href="https://github.com/AlvaroMGueiros/fullstack-integration-challenge">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alvaro-miguel-portfolio.vercel.app/projeto.html?p=notas-fiscais"><img src="assets/projetos/notas-fiscais.jpg" width="100%" alt="Montagem de uma nota fiscal"></a>
+      <h3>Emissão de notas fiscais</h3>
+      <p>Faturamento e estoque em serviços separados, cada um com o seu banco, com novas tentativas e controle de duplicidade entre eles.</p>
+      <p>ASP.NET Core, Angular, PostgreSQL</p>
+      <p><a href="https://github.com/AlvaroMGueiros/Korp_Teste_AlvaroMiguel">Código</a></p>
+    </td>
+  </tr>
+</table>
+
+Clique na imagem para ver o problema, as decisões e as telas de cada um.
+
+## Experiência
+
+**NTT DATA**, Consultor em Engenharia de Sistemas, desde dezembro de 2026
+
+- Aplicações back-end em Java e Spring Boot para o setor bancário
+- APIs REST, serviços, SQL e melhorias em sistemas existentes
+
+**Liga Labs**, estágio em saúde pública de Pernambuco, abril a novembro de 2026
+
+- SISTERS: APIs em NestJS, TypeORM e PostgreSQL seguindo DDD, com documentos no Amazon S3
+- Agente de IA que ajuda a alocar pacientes de terapia renal substitutiva
+- Orí: mapa de Pernambuco com dados do IBGE e análise regional, em Next.js
+
+**DIMASTEC**, Full Stack Pleno, abril de 2025 a agosto de 2026
+
+- Back-end do MyDhas em Java 21 e Spring Boot, integrado ao Saturno
+- Módulos da nova API do Saturno em ASP.NET Core e SQL Server
+- Dashboards em React para mais de 7.000 usuários
+- CI/CD com Docker, Kubernetes e AWS: cerca de 22% menos tempo de deploy e 25% menos bugs nos módulos modernizados
+
+**Show Tecnologia**, Tech Lead do Omnicarga, maio de 2023 a abril de 2025
+
+- Responsável técnico pela plataforma de rastreamento logístico, com contas de até 5.000 dispositivos
+- Consulta de dispositivos cerca de 80% mais rápida, com filtros e validações levados para o SQL
+- Adaptação da plataforma para a CEABS e para a China
+- Prêmio Super Destaque em Transparência, em outubro de 2024
+
+## Tecnologias
+
+<table>
+  <tr><td><b>Back-end</b></td><td>Java, Spring Boot, Node.js, NestJS, C# e .NET, TypeScript, PHP</td></tr>
+  <tr><td><b>Front-end e mobile</b></td><td>React, Next.js, Angular, React Native</td></tr>
+  <tr><td><b>Dados</b></td><td>PostgreSQL e PostGIS, SQL Server, MongoDB, Redis, Kafka</td></tr>
+  <tr><td><b>Infra e qualidade</b></td><td>Docker, Kubernetes, AWS, GitHub Actions, JUnit, Testcontainers, Vitest, Playwright</td></tr>
+</table>
+
+## Formação
+
+- **Ciência da Computação**, bacharelado na UFAPE, de 2022 a dezembro de 2026 (conclusão prevista)
+- **Técnico em Informática**, IFPE, de 2017 a 2020
+- **Cursos:** [Claude Code 101](https://verify.skilljar.com/c/ztpirnd4r2zy) e [Claude Platform 101](https://verify.skilljar.com/c/f2tuzheed788) (Anthropic), [Introduction to Cybersecurity](https://www.credly.com/badges/93c973b8-a572-48b8-99e2-cd0090ed8868) (Cisco), Scope AI Solutions (OpenAI)
