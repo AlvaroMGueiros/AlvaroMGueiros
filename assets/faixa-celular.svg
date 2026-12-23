@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="392" viewBox="0 0 480 392" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<clipPath id="c"><rect width="480" height="392" rx="12"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="480" height="392" fill="#2551f4"/>
+<text x="22" y="70" font-size="46" font-weight="600" letter-spacing="-1.4" fill="#fff">Álvaro Miguel</text>
+<text x="24" y="106" font-size="19" fill="#fff">Engenheiro de software full stack,</text>
+<text x="24" y="132.6" font-size="19" fill="#fff">com foco em back-end</text>
+<path d="M152.0 194V370" stroke="#fff" stroke-opacity=".2"/><text x="152.0" y="184" font-size="15" fill="#fff" fill-opacity=".8">2022</text>
+<path d="M211.8 194V370" stroke="#fff" stroke-opacity=".2"/><text x="211.8" y="184" font-size="15" fill="#fff" fill-opacity=".8">2023</text>
+<path d="M271.6 194V370" stroke="#fff" stroke-opacity=".2"/><text x="271.6" y="184" font-size="15" fill="#fff" fill-opacity=".8">2024</text>
+<path d="M331.4 194V370" stroke="#fff" stroke-opacity=".2"/><text x="331.4" y="184" font-size="15" fill="#fff" fill-opacity=".8">2025</text>
+<path d="M391.2 194V370" stroke="#fff" stroke-opacity=".2"/><text x="391.2" y="184" font-size="15" fill="#fff" fill-opacity=".8">2026</text>
+<path d="M451.0 194V370" stroke="#fff" stroke-opacity=".2"/>
+<text x="24" y="217.4" font-size="15" fill="#fff" font-weight="400">UFAPE</text>
+<rect x="152.0" y="200" width="299.0" height="24" rx="3" fill="none" stroke="#fff" stroke-opacity=".7"/>
+<text x="24" y="251.4" font-size="15" fill="#fff" font-weight="400">Show Tecnologia</text>
+<rect x="231.7" y="234" width="119.6" height="24" rx="3" fill="#fff" fill-opacity=".45"/>
+<text x="24" y="285.4" font-size="15" fill="#fff" font-weight="400">DIMASTEC</text>
+<rect x="346.4" y="268" width="84.7" height="24" rx="3" fill="#fff" fill-opacity=".45"/>
+<text x="24" y="319.4" font-size="15" fill="#fff" font-weight="400">Liga Labs</text>
+<rect x="406.2" y="302" width="39.9" height="24" rx="3" fill="#fff" fill-opacity=".45"/>
+<text x="24" y="353.4" font-size="15" fill="#fff" font-weight="600">NTT DATA</text>
+<rect x="446.0" y="336" width="34.0" height="24" rx="3" fill="#fff"/>
+</g>
+</svg>
